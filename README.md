@@ -90,17 +90,35 @@ The explained variance of the principal components was:
 
 ## 📊 Visualizations
 
-The project includes the following visualizations:
+### 1. Elbow Method
+The Elbow Method was used to determine the optimal number of clusters.
 
-- Numerical Feature Distributions
-- Gender/Genre Distribution
-- Box Plots for Outlier Detection
-- Correlation Heatmap
-- Age vs. Spending Score
-- Annual Income vs. Spending Score
-- Elbow Method Curve
-- K-Means Customer Segmentation Scatter Plot
-- PCA Cluster Visualization
+![Elbow Method](images/elbow_method.png)
+
+### 2. Customer Segmentation
+K-Means Clustering was used to divide customers into five different segments.
+
+![Customer Segmentation](images/customer_segmentation.png)
+
+### 3. Customer Clusters using PCA
+PCA was applied to visualize customer clusters in two dimensions.
+
+![PCA Visualization](images/customer_clusters_pca.png)
+
+### 4. Correlation Heatmap
+The heatmap shows the correlation between numerical features.
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 5. Age vs Spending Score
+This scatter plot shows the relationship between customer age and spending score.
+
+![Age vs Spending Score](images/age_vs_spending.png)
+
+### 6. Annual Income vs Spending Score
+This scatter plot illustrates the relationship between annual income and spending score.
+
+![Annual Income vs Spending Score](images/income_vs_spending.png)
 
 ## Conclusion
 
