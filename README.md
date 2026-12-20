@@ -1,12 +1,13 @@
-
 # Mall Customer Segmentation 📊
 
 ## Project Overview
+
 This project focuses on segmenting mall customers into different groups using the K-Means Clustering algorithm.
 
 The goal is to understand customer behavior based on their annual income and spending scores and identify different customer segments.
 
 ## Dataset Description
+
 The Mall Customers dataset contains 200 customer records and 5 features:
 
 - CustomerID
@@ -15,7 +16,14 @@ The Mall Customers dataset contains 200 customer records and 5 features:
 - Annual Income (k$)
 - Spending Score (1-100)
 
+**Dataset Information:**
+- Total Records: 200
+- Total Features: 5
+- Missing Values: None
+- Duplicate Records: Checked during data cleaning
+
 ## Tools and Technologies
+
 - Python
 - Google Colab
 - Pandas
@@ -37,32 +45,71 @@ The Mall Customers dataset contains 200 customer records and 5 features:
 9. Cluster Visualization using PCA
 
 ## Machine Learning Algorithm
-K-Means Clustering
 
-The model uses Annual Income and Spending Score to divide customers into 5 clusters.
+**K-Means Clustering**
 
-## Customer Segmentation Results
+The model uses two features:
+- Annual Income (k$)
+- Spending Score (1-100)
 
-Five customer segments were identified:
+StandardScaler was applied to scale the selected features before clustering.
 
-- Cluster 0: Average Income, Average Spending
-- Cluster 1: High Income, High Spending
-- Cluster 2: Low Income, High Spending
-- Cluster 3: High Income, Low Spending
-- Cluster 4: Low Income, Low Spending
+The Elbow Method was used to determine the optimal number of clusters. Based on the analysis, 5 clusters were selected.
 
-## PCA Visualization
+## 📈 Results and Findings
+
+The K-Means Clustering algorithm successfully divided 200 mall customers into five different segments.
+
+### Cluster Summary
+
+| Cluster | Customers | Avg. Age | Avg. Income | Avg. Spending |
+|---|---:|---:|---:|---:|
+| 0 | 81 | 42.72 | 55.30 | 49.52 |
+| 1 | 39 | 32.69 | 86.54 | 82.13 |
+| 2 | 22 | 25.27 | 25.73 | 79.36 |
+| 3 | 35 | 41.11 | 88.20 | 17.11 |
+| 4 | 23 | 45.22 | 26.30 | 20.91 |
+
+### Customer Segment Interpretation
+
+- **Cluster 0:** Average income and average spending customers.
+- **Cluster 1:** High income and high spending customers.
+- **Cluster 2:** Low income and high spending customers.
+- **Cluster 3:** High income and low spending customers.
+- **Cluster 4:** Low income and low spending customers.
+
+### PCA Visualization
 
 Principal Component Analysis (PCA) was used to visualize the customer clusters in two dimensions.
+
+The explained variance of the principal components was:
+
+- PC1: 50.50%
+- PC2: 49.50%
+- Total Explained Variance: 100%
+
+## 📊 Visualizations
+
+The project includes the following visualizations:
+
+- Numerical Feature Distributions
+- Gender/Genre Distribution
+- Box Plots for Outlier Detection
+- Correlation Heatmap
+- Age vs. Spending Score
+- Annual Income vs. Spending Score
+- Elbow Method Curve
+- K-Means Customer Segmentation Scatter Plot
+- PCA Cluster Visualization
 
 ## Conclusion
 
 This project demonstrates how unsupervised machine learning can be used to identify customer segments based on income and spending behavior.
 
+The analysis identified five distinct customer groups, providing useful insights into different customer spending patterns.
+
 These insights can help businesses understand their customers and develop more targeted marketing strategies.
 
 ## Author
 
-Minahil
-
-BS Mathematics |Aspiring Data Analyst
+**Minahil**
